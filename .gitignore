@@ -8,3 +8,14 @@ wheels/
 
 # Virtual environments
 .venv
+
+# support files
+*.html
+*.pdf
+
+# Sensitive config
+config.json
+.env
+
+# sensitive key
+*.pem
